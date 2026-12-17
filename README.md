@@ -65,3 +65,6 @@ Happy healthy cat
 **Weight:** 11 LB
 
 * +Clicker training
+
+### 2026/12/17
+**Weight:** 11.6 LB
